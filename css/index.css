@@ -1,0 +1,65 @@
+#img1{
+    width: 100%;
+    height: 500px;
+}
+h1{
+    text-align: center;
+    font-size: 100px;
+}
+ header img{
+width: 10%;
+height: 70px;
+ }
+header h1 {
+    font-size: 30px;
+    letter-spacing: 1px;
+    color: blue;
+}
+.content{
+ background: url(../img/image5.png);
+ height: 1200px;
+background-repeat: no-repeat;
+background-size: cover;
+}
+header{
+    display: flex;
+justify-content: space-between;
+background-color:orange;
+}
+h2{
+    font-size: 70px;
+    text-align: center;
+    color: rgb(12, 113, 202);
+}
+marquee img{
+    height: 30%;
+    width:30%
+}
+.gallary {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+}
+
+.gallary img {
+    width: 100%;
+    height: 200px;
+   
+    border-radius: 10px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallary img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+footer{
+    width:100%;
+height: 40px;
+align-items: center;
+line-height: 35px;
+color: rgb(171, 171, 183);
+text-align: center;
+background-color: rgb(9, 6, 20);
+
+}
